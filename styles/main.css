@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: rgb(46, 50, 56);
+  color: #c8c6c6;
+}
+
+.app {
+  max-width: 430px;
+  height: 100vh;
+  position: relative;
+  height: 100vh;
+}
+
+.main_circle {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border: 1px solid gray;
+  border-radius: 50%;
+  margin: 200px auto;
+}
+
+.lamp {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 10px;
+  height: 10px;
+
+  border: 1px solid gray;
+  border-radius: 50%;
+
+  background-color: rgb(3, 66, 3);
+
+  /* transform: translate(-50%, -50%); */
+}
+
+/* .lamp_0 {
+  transform: translate(-50%, -50%) rotate(0deg) translateY(-150px);
+}
+
+
+.lamp_1 {
+  transform: translate(-50%, -50%) rotate(45deg) translateY(-150px);
+}
+
+
+.lamp_2 {
+  transform: translate(-50%, -50%) rotate(90deg) translateY(-150px);
+}
+
+.lamp_3 {
+  transform: translate(-50%, -50%) rotate(135deg) translateY(-150px);
+}
+
+
+.lamp_4 {
+  transform: translate(-50%, -50%) rotate(180deg) translateY(-150px);
+}
+
+.lamp_5 {
+  transform: translate(-50%, -50%) rotate(225deg) translateY(-150px);
+}
+
+.lamp_6 {
+  transform: translate(-50%, -50%) rotate(270deg) translateY(-150px);
+}
+
+.lamp_7 {
+  transform: translate(-50%, -50%) rotate(315deg) translateY(-150px);
+} */
+
+.active {
+  background: rgb(64, 239, 64);
+}
