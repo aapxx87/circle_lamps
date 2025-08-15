@@ -12,9 +12,9 @@ body {
 
 .app {
   max-width: 430px;
-  height: 100vh;
+  padding-top: 100px;
+  /* height: 100vh; */
   position: relative;
-  height: 100vh;
 }
 
 .main_circle {
@@ -23,7 +23,7 @@ body {
   height: 300px;
   border: 1px solid gray;
   border-radius: 50%;
-  margin: 200px auto;
+  margin: 0 auto;
 }
 
 .lamp {
@@ -39,44 +39,35 @@ body {
 
   background-color: rgb(3, 66, 3);
 
-  /* transform: translate(-50%, -50%); */
 }
 
 /* .lamp_0 {
   transform: translate(-50%, -50%) rotate(0deg) translateY(-150px);
 }
 
-
 .lamp_1 {
   transform: translate(-50%, -50%) rotate(45deg) translateY(-150px);
-}
-
-
-.lamp_2 {
-  transform: translate(-50%, -50%) rotate(90deg) translateY(-150px);
-}
-
-.lamp_3 {
-  transform: translate(-50%, -50%) rotate(135deg) translateY(-150px);
-}
-
-
-.lamp_4 {
-  transform: translate(-50%, -50%) rotate(180deg) translateY(-150px);
-}
-
-.lamp_5 {
-  transform: translate(-50%, -50%) rotate(225deg) translateY(-150px);
-}
-
-.lamp_6 {
-  transform: translate(-50%, -50%) rotate(270deg) translateY(-150px);
-}
-
-.lamp_7 {
-  transform: translate(-50%, -50%) rotate(315deg) translateY(-150px);
 } */
 
 .active {
   background: rgb(64, 239, 64);
+}
+
+
+/* ? -------- CONTROLLS -------- */
+
+.container_controlls {
+  width: 100%;
+  margin-top: 300px;
+  /* border: 1px solid gray; */
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  padding: 20px 40px;
+  border-radius: 30px;
+  border: 2px solid gray;
+  background: transparent;
+  color: #fff;
 }
